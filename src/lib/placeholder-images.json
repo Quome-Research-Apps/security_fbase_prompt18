@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A vibrant cityscape representing community and connection.",
+      "imageUrl": "https://images.unsplash.com/photo-1444084316824-dc26d6657664?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaXR5fGVufDB8fHx8MTc2ODg2NDU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city"
+    },
+    {
+      "id": "report",
+      "description": "An icon representing reporting an issue.",
+      "imageUrl": "https://images.unsplash.com/photo-1644035525230-61eae56969da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZXBvcnQlMjBpY29ufGVufDB8fHx8MTc2ODg2NDU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "report icon"
+    },
+    {
+      "id": "route",
+      "description": "An icon representing routing and process flow.",
+      "imageUrl": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmbG93Y2hhcnR8ZW58MHx8fHwxNzY4ODY0NTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flowchart"
+    },
+    {
+      "id": "resolve",
+      "description": "An icon representing a resolved or completed task.",
+      "imageUrl": "https://images.unsplash.com/photo-1608541737042-87a12275d313?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjaGVja21hcmt8ZW58MHx8fHwxNzY4ODY0NTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "checkmark"
+    },
+    {
+      "id": "map",
+      "description": "A stylized map of a city.",
+      "imageUrl": "https://images.unsplash.com/photo-1717343823307-973d0903d222?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2l0eSUyMG1hcHxlbnwwfHx8fDE3Njg3OTc5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city map"
+    },
+    {
+      "id": "pothole",
+      "description": "A car wheel hitting a pothole on a road.",
+      "imageUrl": "https://images.unsplash.com/photo-1591080954453-2936efa54c5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cG90aG9sZSUyMHJvYWR8ZW58MHx8fHwxNzY4NzY4MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pothole road"
+    },
+    {
+      "id": "streetlight",
+      "description": "A broken streetlight on a city street at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1646197523215-e7add071e4a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxicm9rZW4lMjBzdHJlZXRsaWdodHxlbnwwfHx8fDE3Njg4NTUzMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "broken streetlight"
+    },
+    {
+      "id": "graffiti",
+      "description": "Graffiti spray-painted on a brick wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1508162326105-bb8eac9e4630?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncmFmZml0aSUyMHdhbGx8ZW58MHx8fHwxNzY4ODIyNjAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graffiti wall"
+    },
+    {
+      "id": "trash",
+      "description": "An overflowing public trash can on a sidewalk.",
+      "imageUrl": "https://images.unsplash.com/photo-1762805543739-861a9901a304?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxvdmVyZmxvd2luZyUyMHRyYXNofGVufDB8fHx8MTc2ODg1NTMwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "overflowing trash"
+    }
+  ]
 }
